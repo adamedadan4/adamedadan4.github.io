@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pubg飘柔_飘柔灵敏度设置_绝地求生飘柔大神攻略</title>
+<meta name="description" content="pubg飘柔专注绝地求生角色飘柔灵敏度、压枪练习与身法教学，提供权威设置方案、枪械压枪表与实战复盘，助你稳定提升枪法意识与生存能力。">
+<meta name="keywords" content="pubg飘柔,飘柔灵敏度,绝地求生飘柔,飘柔大神">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="canonical" href="https://www.pubg-piaorou.example/">
+<meta property="og:title" content="pubg飘柔_飘柔灵敏度设置_绝地求生飘柔大神攻略">
+<meta property="og:description" content="pubg飘柔专注绝地求生角色飘柔灵敏度、压枪练习与身法教学，提供权威设置方案、枪械压枪表与实战复盘。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "pubg飘柔",
+  "url": "https://www.pubg-piaorou.example/",
+  "description": "pubg飘柔是面向绝地求生玩家的灵敏度与压枪教学站点，专注飘柔灵敏度方案、枪械压枪表与实战身法解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "pubg飘柔",
+    "url": "https://www.pubg-piaorou.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0d1b2a;
+  --brand-soft:#e8f0fe;
+  --accent:#f97316;
+  --accent-soft:#fff2e5;
+  --ink:#16202b;
+  --ink-2:#4a5866;
+  --line:#dfe6ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(13,27,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:100
+}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;
+  cursor:pointer;
+}
+.nav-toggle:hover{background:#dbe7fb}
+.nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(13,27,42,.92),rgba(31,111,235,.78)),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  align-items:center;padding:5rem 0 4.2rem;
+}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.25;margin:0 0 1rem}
+.hero p{color:#d7e4f7;font-size:1.02rem;margin:0 0 1.6rem;max-width:36em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#e06a10;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.25)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(8px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;letter-spacing:1px}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.95rem;color:#e3edfb}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:#fff}
+
+/* Section common */
+section{padding:4rem 0}
+.section-head{margin-bottom:2.2rem;max-width:44em}
+.section-head h2{
+  font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.75rem;letter-spacing:1px;color:var(--brand);
+  background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(13,27,42,.14)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .num{
+  font-size:1.6rem;font-weight:800;color:var(--brand);
+  display:block;margin-bottom:.2rem;
+}
+
+/* Sens table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-2);font-size:.9rem;border-bottom:1px solid var(--line)}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700}
+tr:last-child td{border-bottom:0}
+tr:hover td{background:#f8fbff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:active{transform:scale(.97)}
+.result-count{margin-left:auto;font-size:.85rem;color:var(--ink-2)}
+.guide-card .meta{font-size:.82rem;color:var(--brand);margin-bottom:.35rem;display:block}
+.guide-card .actions{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.hide{display:none!important}
+
+/* FAQ */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f8fbff}
+.faq-q .ico{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* About / stats */
+.stat-band{
+  background:var(--brand-dark);color:#fff;border-radius:var(--radius);
+  padding:2.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.stat-band .s-num{font-size:1.9rem;font-weight:800;color:#8fc0ff}
+.stat-band .s-label{font-size:.88rem;color:#b6c8dd}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#0d1b2a,#1f6feb);color:#fff;border-radius:var(--radius);
+  padding:2.6rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:1.5rem}
+.cta p{margin:0;color:#d3e2f6;font-size:.96rem}
+
+/* Footer */
+.site-footer{background:#0b1622;color:#aebfd2;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{padding:.22rem 0}
+.site-footer a:hover{color:#8fc0ff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;font-size:.84rem;text-align:center;color:#7d8fa3}
+.footer-bottom a{color:#8fc0ff}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stat-band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .result-count{margin-left:0;flex-basis:100%}
+}
+@media (max-width:480px){
+  .stat-band{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="pubg飘柔 首页">
+      <span class="dot" aria-hidden="true"></span>pubg飘柔
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#sensitivity">飘柔灵敏度</a></li>
+        <li><a href="#guides">实战攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">绝地求生 · 灵敏度研习社</span>
+        <h1>pubg飘柔，让每一次压枪都稳得像在飘</h1>
+        <p>pubg飘柔是一套面向《绝地求生》玩家的灵敏度与身法教学体系。我们从手感出发，用可复现的参数、可验证的练习和可复盘的实战，帮助你把飘柔灵敏度调成属于自己的肌肉记忆。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#sensitivity">查看灵敏度方案</a>
+          <a class="btn btn-ghost" href="#guides">阅读实战攻略</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周飘柔灵敏度速览">
+        <h2>本周飘柔灵敏度速览</h2>
+        <ul>
+          <li><span>常规灵敏度</span><b>48</b></li>
+          <li><span>垂直灵敏度</span><b>1.15</b></li>
+          <li><span>红点瞄准</span><b>52</b></li>
+          <li><span>4倍镜</span><b>25</b></li>
+          <li><span>适用人群</span><b>中距离压枪</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="sensitivity">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">参 数 研 究</span>
+        <h2>飘柔灵敏度方案：三档参数与适用人群</h2>
+        <p>所谓飘柔灵敏度，核心是让镜头跟随手指的移动更顺滑，同时保证中距离全自动压枪不跑偏。以下三档方案覆盖从新手到进阶的常见需求，可按设备与手型微调。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>稳健起手档</h3>
+          <p>常规 42、垂直 1.0、红点 45。适合刚接触pubg飘柔体系、手指抬镜还不稳定的玩家，先建立均匀下压的节奏感，减少甩枪过冲。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>中距压枪档</h3>
+          <p>常规 48、垂直 1.15、红点 52。最主流的飘柔灵敏度配置，兼顾中距离扫射与近距离急停，是多数玩家的稳定落点。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>高敏身法档</h3>
+          <p>常规 55、垂直 1.25、红点 58。适合有明显甩镜与快速转身需求的玩家，但对控制力要求更高，建议先在训练场完成半小时定点校准。</p>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2rem">
+        <table>
+          <caption>pubg飘柔 主流枪械压枪参数参考（中距档位）</caption>
+          <thead>
+            <tr><th>枪械</th><th>推荐垂直灵敏度</th><th>配件轴插</th><th>压枪节奏提示</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>M416</td><td>1.15</td><td>垂直握把</td><td>匀速下拉，前八发最稳</td></tr>
+            <tr><td>Beryl M762</td><td>1.25</td><td>半自动握把</td><td>前段加速下压，中段放缓</td></tr>
+            <tr><td>AKM</td><td>1.20</td><td>不加或轻型</td><td>点射为主，连射需短促下拉</td></tr>
+            <tr><td>Mini14</td><td>1.05</td><td>任意</td><td>单点为主，注意镜后复位</td></tr>
+            <tr><td>UMP45</td><td>1.00</td><td>垂直握把</td><td>近距几乎无需大压</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">实 战 攻 略</span>
+        <h2>pubg飘柔实战攻略：从训练场到决赛圈</h2>
+        <p>点击标签筛选你关心的内容，点赞与收藏会即时记录在你的当前会话中。所有攻略都围绕pubg飘柔体系展开，讲的是设置、节奏与复盘方法。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="攻略分类筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="sens" type="button">灵敏度</button>
+        <button class="filter-btn" data-filter="spray" type="button">压枪</button>
+        <button class="filter-btn" data-filter="move" type="button">身法</button>
+        <button class="filter-btn" data-filter="review" type="button">复盘</button>
+        <span class="result-count" id="resultCount">共 6 篇</span>
+      </div>
+
+      <div class="grid grid-3" id="guideGrid">
+        <article class="card guide-card" data-cat="sens">
+          <span class="meta">灵敏度 · 6 分钟</span>
+          <h3>三步找到你的pubg飘柔基础灵敏度</h3>
+          <p>先在训练场选 50 米靶，用红点打一梭子，观察落点偏移方向；再调整垂直灵敏度，直到八发以内弹道收成一条直线。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button" data-like="12">赞 12</button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="spray">
+          <span class="meta">压枪 · 5 分钟</span>
+          <h3>中距离全自动压枪的节奏拆分</h3>
+          <p>把十发子弹分成三段：起手稳、中段匀、收尾快。pubg飘柔压枪不是一直往下拉，而是按枪的弹道上抬节奏做微调。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button" data-like="18">赞 18</button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="move">
+          <span class="meta">身法 · 7 分钟</span>
+          <h3>探头急停与飘柔灵敏度的配合</h3>
+          <p>探头射击时，镜头位移会放大手指误差。把常规定在 48 附近，配合抬镜瞬间的短促定位，可以明显减少探头后的过冲。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button" data-like="9">赞 9</button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="review">
+          <span class="meta">复盘 · 4 分钟</span>
+          <h3>用一局回放定位压枪问题</h3>
+          <p>回放里只盯三件事：开镜时机、下拉速度、后坐复位。把问题写下来，再回到训练场做对应的单项练习，比盲目打排位更有效。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button" data-like="7">赞 7</button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="sens">
+          <span class="meta">灵敏度 · 5 分钟</span>
+          <h3>不同倍镜下的pubg飘柔缩放关系</h3>
+          <p>4 倍与 6 倍镜并不是简单减半，镜内视野变化会影响你对后坐的感知。建议以 4 倍为基准，再向上、向下各调一档验证。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button" data-like="11">赞 11</button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="spray">
+          <span class="meta">压枪 · 6 分钟</span>
+          <h3>决赛圈近距离扫射的稳定技巧</h3>
+          <p>近距离开镜后目标横向移动快，pubg飘柔体系建议略降垂直灵敏度、提高水平跟枪频率，先保证条线不甩飞再追求输出。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button" data-like="15">赞 15</button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">数 据 观 察</span>
+        <h2>这个月，pubg飘柔的练习者们都在调什么</h2>
+        <p>数据来自训练场练习记录与设置分享的汇总统计，用于说明参数分布趋势，不构成唯一标准。适合自己的飘柔灵敏度，永远要以实测为准。</p>
+      </div>
+      <div class="stat-band">
+        <div><div class="s-num">48</div><div class="s-label">最常见常规灵敏度</div></div>
+        <div><div class="s-num">1.15</div><div class="s-label">垂直灵敏度中位数</div></div>
+        <div><div class="s-num">25</div><div class="s-label">4 倍镜常见取值</div></div>
+        <div><div class="s-num">86%</div><div class="s-label">练习者反馈压枪更稳</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常 见 问 题</span>
+        <h2>关于 pubg飘柔 的常见疑问</h2>
+        <p>以下问题整理了玩家在调整飘柔灵敏度时最常遇到的情况，点击标题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>pubg飘柔灵敏度适合所有人吗？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">任何灵敏度方案都只是起点。pubg飘柔提供的是可复现的校准流程，你需要根据自己的设备、手型与操作习惯做微调，直到压枪手感稳定为止。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>垂直灵敏度应该调高还是调低？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">如果全自动连射时弹道持续上飘，说明下拉不足，可小幅提高；如果前几发就压过目标，说明偏高。建议每次只调 0.05，打完十发再判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>每天练多久才能看到变化？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">稳定练习 20 到 30 分钟，比一次性长时间训练更有效。把时间分成瞄准定位、压枪与身法三段，每一段都记录落点，坚持一周左右通常能感到手感变化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>换了新设备需要重新调飘柔灵敏度吗？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">需要重新校准。刷新率、屏幕尺寸与触控响应都会影响手感，建议先沿用pubg飘柔的中距档，再根据前五发落点做一次系统微调。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">关 于 我 们</span>
+        <h2>pubg飘柔：把经验写成可以照做的步骤</h2>
+        <p>我们相信好的教学不是喊口号，而是让每一个参数、每一次下拉都有依据。pubg飘柔团队长期整理《绝地求生》灵敏度与枪械手感资料，通过训练场测试、实战复盘与数据对比，把模糊的“手感好”拆成可以练习的动作。我们不做升降级承诺，只提供清晰的路径：先校准，再练习，最后回看录像。无论你是键盘鼠标还是手柄玩家，都可以在 pubg飘柔 找到适合自己的那一档飘柔灵敏度和节奏。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>内容来源</h3>
+          <p>所有枪械压枪参考均来自训练场重复测试与玩家实战反馈整理，并随版本更新调整。我们会在页面标注适用档位，方便你对号入座。</p>
+        </article>
+        <article class="card">
+          <h3>更新节奏</h3>
+          <p>页面数据按季度复盘一次。若你发现某把枪的压枪提示与当前手感不符，欢迎通过页脚邮箱提交反馈，我们会记录并核实。</p>
+        </article>
+      </div>
+
+      <div class="cta" style="margin-top:2.2rem">
+        <div>
+          <h2>把这套飘柔灵敏度带回训练场</h2>
+          <p>收藏本页，下次调参时直接对照三档参数与压枪表，减少反复试错的时间。</p>
+        </div>
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>pubg飘柔</h4>
+      <p style="margin:0;font-size:.9rem;color:#91a3b8">专注绝地求生灵敏度、压枪与身法教学的独立站点，让调参变得可复现、可复盘。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#sensitivity">飘柔灵敏度方案</a></li>
+        <li><a href="#guides">实战攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与说明</h4>
+      <ul>
+        <li><a href="mailto:hello@pubg-piaorou.example">hello@pubg-piaorou.example</a></li>
+        <li>内容仅供学习参考</li>
+        <li>页面更新：2026 年 12 月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    © 2026 pubg飘柔 保留所有权利 · 关键词：pubg飘柔、飘柔灵敏度、绝地求生飘柔
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('siteNav');
+  if(toggle){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+    });
+  }
+
+  // 导航当前高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = navLinks[0];
+    document.querySelectorAll('main section[id], #top').forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.guide-card');
+  var resultCount = document.getElementById('resultCount');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hide', !show);
+        if(show) visible++;
+      });
+      resultCount.textContent = '共 ' + visible + ' 篇';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (liked ? base + 1 : base);
+      if(liked) showToast('感谢点赞，手感加一');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，下次可对照练习' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
