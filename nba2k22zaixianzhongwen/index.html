@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nba2k22在线中文版_nba2k22中文版网页入口_篮球模拟游戏中文指南</title>
+<meta name="description" content="nba2k22在线中文版官方资讯站，汇集游戏下载说明、操作进阶、球员阵容、模式解析与常见问题，助你快速体验篮球模拟乐趣。">
+<meta name="keywords" content="nba2k22在线中文版,nba2k22中文版网页入口,篮球模拟游戏中文指南">
+<meta property="og:title" content="nba2k22在线中文版 - 篮球模拟游戏中文指南">
+<meta property="og:description" content="了解nba2k22在线中文版的玩法、阵容、模式与常见问题，中文玩家一站式参考。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"nba2k22在线中文版",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"nba2k22在线中文版资讯与玩法指南，覆盖篮球模拟游戏中文内容。",
+  "publisher":{"@type":"Organization","name":"nba2k22在线中文版"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#153a9c;
+  --accent:#f26522;
+  --ink:#172033;
+  --muted:#5a6478;
+  --line:#e2e7f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(23,32,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid rgba(242,101,34,.65);outline-offset:2px}
+::selection{background:rgba(31,79,216,.18)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{font-size:1.16rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:8px;color:var(--ink);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s
+}
+.nav a:hover,.nav a:focus{background:#eef2fb;color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:6px;background:#eef2fb;border-radius:999px;padding:4px 6px 4px 14px}
+.search-box input{
+  border:0;background:transparent;outline:none;font:inherit;font-size:.9rem;width:150px;color:var(--ink)
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:6px 14px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer
+}
+.search-box button:hover{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;font-size:1.2rem;color:var(--ink);cursor:pointer
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#14307f 0%,#1f4fd8 55%,#3d74f0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,101,34,.45),transparent 46%);
+  pointer-events:none
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:36px;align-items:center;padding:64px 0 72px
+}
+.hero h1{
+  font-size:clamp(1.75rem,1.1rem + 2.6vw,3rem);line-height:1.25;margin:0 0 16px;font-weight:800
+}
+.hero p{color:#dbe4fb;margin:0 0 24px;max-width:46ch}
+.hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tag{
+  font-size:.78rem;padding:4px 12px;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28)
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(242,101,34,.35)}
+.btn-primary:hover{background:#d9531a;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(8,18,52,.4);
+  border:1px solid rgba(255,255,255,.22)
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:28px 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,1rem + 1vw,1.9rem);color:var(--brand-dark);font-weight:800}
+.stat span{font-size:.84rem;color:var(--muted)}
+/* sections */
+section{padding:64px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:28px}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase
+}
+.sec-head h2{
+  font-size:clamp(1.3rem,1rem + 1.4vw,2rem);margin:6px 0 10px;font-weight:800;line-height:1.3
+}
+.sec-head p{color:var(--muted);margin:0;max-width:66ch}
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(23,32,51,.14);border-color:#c9d5ef}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px}
+.card-body h3{margin:0 0 8px;font-size:1.05rem;font-weight:700}
+.card-body p{margin:0 0 12px;color:var(--muted);font-size:.92rem}
+.chip-row{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  font-size:.76rem;padding:3px 10px;border-radius:999px;background:#eef2fb;color:var(--brand-dark);font-weight:600
+}
+.article-link{font-weight:700;font-size:.9rem}
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 18px;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:20px;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;margin-top:16px
+}
+/* list rows */
+.row-list{display:grid;gap:14px}
+.row{
+  display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;
+  transition:border-color .2s,box-shadow .2s
+}
+.row:hover{border-color:#c4d2ee;box-shadow:var(--shadow)}
+.row img{width:96px;height:64px;object-fit:cover;border-radius:10px}
+.row h3{margin:0 0 4px;font-size:1rem}
+.row p{margin:0;color:var(--muted);font-size:.88rem}
+.row-actions{display:flex;gap:8px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;
+  font:inherit;font-size:.82rem;font-weight:600;color:var(--ink);cursor:pointer;transition:all .2s;white-space:nowrap
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffe9df;border-color:#f6b795;color:#c34a12}
+.mini-btn.saved{background:#e8effe;border-color:#a9c2f5;color:var(--brand-dark)}
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 20px;
+  font:inherit;font-weight:700;font-size:1rem;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px
+}
+.faq-q:hover{background:#f7f9fe}
+.faq-q .mark{
+  flex:none;width:24px;height:24px;border-radius:50%;background:#eef2fb;color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1rem;line-height:1;transition:transform .22s,background .22s
+}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 20px 18px;color:var(--muted);font-size:.93rem}
+/* guide */
+.guide{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.guide-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  box-shadow:var(--shadow);border-left:5px solid var(--brand)
+}
+.guide-card:nth-child(even){border-left-color:var(--accent)}
+.guide-card h3{margin:0 0 8px;font-size:1.05rem}
+.guide-card p{margin:0;color:var(--muted);font-size:.92rem}
+/* newsletter */
+.cta{
+  background:linear-gradient(120deg,#153a9c,#1f4fd8 60%,#3d74f0);
+  color:#fff;border-radius:18px;padding:40px;display:grid;grid-template-columns:1.2fr 1fr;
+  gap:28px;align-items:center;box-shadow:0 16px 40px rgba(21,58,156,.28)
+}
+.cta h2{margin:0 0 10px;font-size:clamp(1.2rem,1rem + 1vw,1.7rem)}
+.cta p{margin:0;color:#dbe4fb;font-size:.94rem}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;border:0;border-radius:10px;padding:13px 16px;font:inherit;font-size:.94rem;
+  background:rgba(255,255,255,.95);color:var(--ink)
+}
+.cta-form button{border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:700;background:var(--accent);color:#fff;cursor:pointer}
+.cta-form button:hover{background:#d9531a}
+/* footer */
+.site-footer{background:#101a33;color:#aab4cc;padding:48px 0 24px;margin-top:56px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h3{color:#fff;font-size:.96rem;margin:0 0 12px}
+.site-footer p{margin:0 0 10px;font-size:.88rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:#aab4cc;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
+}
+/* floating */
+.float-tools{position:fixed;right:18px;bottom:18px;display:grid;gap:10px;z-index:60}
+.float-tools button{
+  width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;
+  color:var(--ink);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);transition:all .2s
+}
+.float-tools button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#172033;color:#fff;padding:12px 22px;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.hide{display:none !important}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:48px 0 56px}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;padding:30px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto}
+  .nav{
+    position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 4vw 16px;
+    box-shadow:0 12px 24px rgba(23,32,51,.1);display:none
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px}
+  .search-box{display:none}
+  .search-box.mobile-show{display:flex;margin:6px 0 4px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+  .grid-3,.grid-2,.guide{grid-template-columns:1fr}
+  .row{grid-template-columns:72px 1fr;grid-template-areas:"img txt" "act act"}
+  .row img{width:72px;height:54px;grid-area:img}
+  .row .row-txt{grid-area:txt}
+  .row .row-actions{grid-area:act;justify-content:flex-start}
+  section{padding:46px 0}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+  .float-tools{right:12px;bottom:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">nba2k22<span>在线中文版</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">首页概览</a>
+      <a href="#modes">核心玩法</a>
+      <a href="#lineup">球员阵容</a>
+      <a href="#guide">操作进阶</a>
+      <a href="#news">资讯动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box" id="searchBox">
+      <input type="search" id="searchInput" placeholder="搜索玩法 / 球员 / 模式" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="hero-tags">
+        <span class="tag">篮球模拟</span>
+        <span class="tag">中文界面</span>
+        <span class="tag">在线对战</span>
+        <span class="tag">生涯模式</span>
+      </div>
+      <h1>nba2k22在线中文版，让每一次持球都更懂你的节奏</h1>
+      <p>从街头球场到总决赛舞台，nba2k22在线中文版把完整的篮球模拟体验带到中文玩家面前。清晰的中文本地化界面、细腻的投篮手感调校与丰富的球队经营内容，陪伴你从新手一路走到老将。本页整理了玩法解析、阵容建议、操作进阶与常见问答，方便你随时查阅。</p>
+      <div class="hero-actions">
+        <a href="#modes" class="btn btn-primary">查看核心玩法</a>
+        <a href="#guide" class="btn btn-ghost">阅读操作进阶</a>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=80" alt="nba2k22在线中文版中的篮球场与球员持球画面" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="站点数据概览">
+  <div class="wrap stats-grid">
+    <div class="stat"><b>6 大</b><span>核心玩法模式覆盖</span></div>
+    <div class="stat"><b>30 支</b><span>可选球队与经典阵容</span></div>
+    <div class="stat"><b>120+</b><span>中文操作与战术条目</span></div>
+    <div class="stat"><b>每周</b><span>玩法与资讯持续更新</span></div>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">About The Game</div>
+      <h2>为什么说 nba2k22 在线中文版值得反复体验</h2>
+      <p>篮球模拟游戏的魅力，一半在于手感的真实度，一半在于叙事的沉浸感。nba2k22 在线中文版在这两点上都下了功夫：中文解说与界面让信息传达更直接，投篮时机条、球员动作包和防守站位反馈被重新校准，新手不再被复杂操作挡在门外。对于喜欢研究战术的玩家，阵容轮换与教练设置也能提供足够的深度。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=80" alt="nba2k22中文版中球员在三分线外准备出手的瞬间" loading="lazy"></div>
+        <div class="card-body">
+          <h3>手感优先的投篮系统</h3>
+          <p>投篮时机条与球员出手点绑定，配合中文提示可以快速理解不同位置的空位加成，让外线出手更有把握。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=80" alt="nba2k22在线中文版的街头球场场景" loading="lazy"></div>
+        <div class="card-body">
+          <h3>街头与职业模拟并行</h3>
+          <p>从街头场到职业赛场的成长线并行推进，中文任务说明让每一步目标都清晰可见，成长节奏更可控。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=700&q=80" alt="nba2k22中文版球队经营界面示意画面" loading="lazy"></div>
+        <div class="card-body">
+          <h3>球队经营与轮换深度</h3>
+          <p>薪资空间、球员成长与战术板设置相互牵制，中文数据面板让你更快读懂每位球员的真实贡献。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Game Modes</div>
+      <h2>nba2k22 在线中文版的核心玩法模式</h2>
+      <p>不同玩家对篮球模拟的期待并不相同：有人喜欢剧情化的个人成长，有人偏爱赛季经营，也有人只想快速打一场对攻。以下模式覆盖了主要需求，点击标签可筛选你关心的内容。</p>
+    </div>
+    <div class="filters" role="tablist" aria-label="玩法筛选">
+      <button class="filter-btn active" data-filter="all" type="button">全部</button>
+      <button class="filter-btn" data-filter="career" type="button">生涯</button>
+      <button class="filter-btn" data-filter="online" type="button">在线对战</button>
+      <button class="filter-btn" data-filter="manager" type="button">球队经营</button>
+      <button class="filter-btn" data-filter="street" type="button">街头</button>
+    </div>
+    <div class="grid grid-2" id="modeGrid">
+      <article class="card mode-card" data-cat="career">
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">生涯</span><span class="chip">单人</span></div>
+          <h3>个人生涯：从落选秀到球队核心</h3>
+          <p>创建自己的球员，经历选秀、训练营、替补上场到首发的完整路径。中文剧情对话与任务目标降低了理解成本，属性加点建议也更直观。生涯模式的可玩性来自节奏感——每一场比赛都是数据与评价的双重反馈。</p>
+        </div>
+      </article>
+      <article class="card mode-card" data-cat="online">
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">在线对战</span><span class="chip">多人</span></div>
+          <h3>在线对战：与中文球友切磋</h3>
+          <p>匹配机制会尽量考虑技术分层，避免一边倒的对局体验。延迟与网络稳定性对投篮手感影响明显，建议在稳定的有线网络下进行。中文聊天与快捷指令让组队沟通更顺畅。</p>
+        </div>
+      </article>
+      <article class="card mode-card" data-cat="manager">
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">球队经营</span><span class="chip">赛季</span></div>
+          <h3>球队经营：把薪资表当成战术的一环</h3>
+          <p>选秀、交易、训练与伤病管理构成了经营模式的骨架。中文数据面板把效率值、真实命中率等指标翻译成可读结论，帮助你在有限薪资下拼出合理轮换。</p>
+        </div>
+      </article>
+      <article class="card mode-card" data-cat="street">
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">街头</span><span class="chip">休闲</span></div>
+          <h3>街头模式：节奏加快的即兴对抗</h3>
+          <p>半场对攻、三人组队与限时挑战让对局更轻松。街头模式的乐趣在于试错成本低，适合用来练习运球突破与防守脚步，也适合和朋友快速开一局。</p>
+        </div>
+      </article>
+      <article class="card mode-card" data-cat="career">
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">生涯</span><span class="chip">训练</span></div>
+          <h3>训练馆：把动作练成肌肉记忆</h3>
+          <p>投篮、运球与防守脚步的单项训练可以随时进入。建议每次训练只专注一个动作组合，配合中文提示的时机说明，形成稳定的出手节奏。</p>
+        </div>
+      </article>
+      <article class="card mode-card" data-cat="online">
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">在线对战</span><span class="chip">赛季</span></div>
+          <h3>线上赛季：长线排名与奖励</h3>
+          <p>赛季制让排名与奖励有了周期感。合理控制出场频率、避免疲劳累积，比单场爆发更容易稳定上分，这也是不少中文玩家的经验之谈。</p>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">暂时没有匹配的玩法条目，换个标签试试吧。</div>
+  </div>
+</section>
+
+<section id="lineup">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Lineup Picks</div>
+      <h2>球员阵容与位置搭配建议</h2>
+      <p>阵容没有绝对答案，但位置互补是通用原则。以下条目整理了不同风格球员的定位与使用场景，可按兴趣点赞或收藏，方便日后回看。</p>
+    </div>
+    <div class="row-list" id="lineupList">
+      <article class="row">
+        <img src="https://images.unsplash.com/photo-1515523110800-9415d13b84a8?auto=format&fit=crop&w=300&q=80" alt="nba2k22在线中文版中擅长三分投射的控球后卫形象" loading="lazy">
+        <div class="row-txt">
+          <h3>组织型控卫：节奏的掌控者</h3>
+          <p>高传球视野与控球稳定性，负责串联全队，适合偏重挡拆与外线投射的战术体系。</p>
+        </div>
+        <div class="row-actions">
+          <button class="mini-btn like-btn" type="button" aria-label="点赞组织型控卫">👍 点赞 <span class="like-num">128</span></button>
+          <button class="mini-btn save-btn" type="button" aria-label="收藏组织型控卫">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="row">
+        <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=300&q=80" alt="nba2k22中文版里突破能力出色的得分后卫" loading="lazy">
+        <div class="row-txt">
+          <h3>突破型分卫：撕裂防线的发起者</h3>
+          <p>第一步爆发强，擅长杀入内线制造犯规，适合与空间型内线搭档，打开球场宽度。</p>
+        </div>
+        <div class="row-actions">
+          <button class="mini-btn like-btn" type="button" aria-label="点赞突破型分卫">👍 点赞 <span class="like-num">96</span></button>
+          <button class="mini-btn save-btn" type="button" aria-label="收藏突破型分卫">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="row">
+        <img src="https://images.unsplash.com/photo-1505666287802-931dc83948e9?auto=format&fit=crop&w=300&q=80" alt="nba2k22在线中文版中全能型小前锋的防守姿态" loading="lazy">
+        <div class="row-txt">
+          <h3>全能型小前锋：攻防两端的粘合剂</h3>
+          <p>身高与机动性均衡，可换防多个位置，中距离稳定，是阵容里最不容易被针对的一环。</p>
+        </div>
+        <div class="row-actions">
+          <button class="mini-btn like-btn" type="button" aria-label="点赞全能型小前锋">👍 点赞 <span class="like-num">142</span></button>
+          <button class="mini-btn save-btn" type="button" aria-label="收藏全能型小前锋">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="row">
+        <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=300&q=80" alt="nba2k22中文版中负责护框和篮板的大前锋" loading="lazy">
+        <div class="row-txt">
+          <h3>空间型大前锋：拉开禁区的外线支点</h3>
+          <p>具备中远投能力，能为突破型后卫清空篮下。防守端需要队友协防补位，搭配护框中锋更稳。</p>
+        </div>
+        <div class="row-actions">
+          <button class="mini-btn like-btn" type="button" aria-label="点赞空间型大前锋">👍 点赞 <span class="like-num">87</span></button>
+          <button class="mini-btn save-btn" type="button" aria-label="收藏空间型大前锋">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="row">
+        <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=300&q=80" alt="nba2k22在线中文版中的护框中锋球员" loading="lazy">
+        <div class="row-txt">
+          <h3>护框中锋：禁区的最后一道防线</h3>
+          <p>篮板卡位与盖帽时机是核心，挡拆顺下终结稳定。移动速度偏慢时，建议减少换防频率。</p>
+        </div>
+        <div class="row-actions">
+          <button class="mini-btn like-btn" type="button" aria-label="点赞护框中锋">👍 点赞 <span class="like-num">115</span></button>
+          <button class="mini-btn save-btn" type="button" aria-label="收藏护框中锋">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Skill Guide</div>
+      <h2>操作进阶：把细节练成条件反射</h2>
+      <p>nba2k22 在线中文版的操作上限很高，但入门并不复杂。下面四组建议按“先稳后快”的顺序排列，适合循序渐进地练习。</p>
+    </div>
+    <div class="guide">
+      <article class="guide-card">
+        <h3>一、投篮时机：先找节奏，再求速度</h3>
+        <p>不要在刚接球时立刻出手。先用中文时机提示确认球员的出手点位置，空位时尽量让时机条落在绿色区间。连续命中后手感会提升，但不要因此强行出手高难度球。</p>
+      </article>
+      <article class="guide-card">
+        <h3>二、防守站位：预判比抢断更稳</h3>
+        <p>防守时保持一步距离，尽量站在持球人与篮筐的连线上。频繁伸手抢断容易失位后被一步过掉，先用脚步跟住，再在对手收球瞬间补抢断。</p>
+      </article>
+      <article class="guide-card">
+        <h3>三、挡拆配合：用角度而不是速度</h3>
+        <p>挡拆质量取决于掩护角度。持球人稍微向内线挤压，掩护者站定后不要急着顺下，先看防守是否换人，再决定是顺下吃饼还是外弹三分。</p>
+      </article>
+      <article class="guide-card">
+        <h3>四、体能管理：把爆发留到关键回合</h3>
+        <p>中文字幕会提示球员体能状态。前三节避免无意义的全场紧逼，把体力留到第四节最后五分钟，关键回合的命中率与防守强度会明显更稳。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Updates</div>
+      <h2>资讯动态与版本说明</h2>
+      <p>玩法平衡、中文文本优化与活动安排会不定期更新，以下为近期值得关注的几条动态。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1544919982-b61976f0ba43?auto=format&fit=crop&w=700&q=80" alt="nba2k22中文版更新说明配图：篮球入网瞬间" loading="lazy"></div>
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">2026-11-28</span></div>
+          <h3>投篮时机条显示优化</h3>
+          <p>调整了不同球员出手点的提示位置，空位与干扰状态下的颜色反馈更易区分，新手也能更快建立手感。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=700&q=80" alt="nba2k22在线中文版中文解说文本优化配图" loading="lazy"></div>
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">2026-12-01</span></div>
+          <h3>中文解说与提示文本修订</h3>
+          <p>修正了部分战术术语的译法，统一了位置名称与操作提示，界面阅读体验更连贯，减少理解偏差。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=700&q=80" alt="nba2k22中文版线上赛季活动配图" loading="lazy"></div>
+        <div class="card-body">
+          <div class="chip-row"><span class="chip">2026-12-03</span></div>
+          <h3>线上赛季匹配规则调整</h3>
+          <p>赛季中段起会参考近期连胜与出场率优化匹配，减少实力差距过大的对局，鼓励更多中文玩家参与长期赛季。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" aria-label="订阅与关注">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>订阅玩法简报，及时掌握版本变化</h2>
+        <p>留下邮箱即可接收 nba2k22 在线中文版的玩法解析、阵容建议与活动提醒，每月不超过两封，随时可退订。</p>
+      </div>
+      <form class="cta-form" id="subForm">
+        <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="邮箱" required>
+        <button type="submit">立即订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>常见问题解答</h2>
+      <p>整理了中文玩家最常问到的几类问题，点击问题即可展开答案。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">nba2k22 在线中文版需要什么设备配置？<span class="mark">+</span></button>
+        <div class="faq-a"><p>整体配置要求偏中等，重点在显卡与网络。建议使用有线网络以保证在线对战的延迟稳定；若设备性能一般，可适当降低画质与观众细节，换取更流畅的帧率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">中文版和原版在玩法上有什么区别？<span class="mark">+</span></button>
+        <div class="faq-a"><p>核心玩法一致，中文版主要优化了界面文本、战术说明与提示信息，让操作与数据更易理解。部分模式的中文引导会以更直白的方式说明目标与奖励。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新手应该先练哪个模式？<span class="mark">+</span></button>
+        <div class="faq-a"><p>建议从训练馆和街头模式入手，先把投篮时机与防守脚步练熟，再进入生涯模式。生涯模式的比赛节奏更完整，但前期需要一定的操作基础。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">在线对战总是手感不好怎么办？<span class="mark">+</span></button>
+        <div class="faq-a"><p>先排查网络延迟，其次检查是否在低帧率下进行。投篮时机条受帧率影响较大，稳定帧率往往比提升画质更重要。另外建议减少无谓的强行出手，优先寻找空位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">球员阵容怎么搭才不亏？<span class="mark">+</span></button>
+        <div class="faq-a"><p>遵循“外线有投射、内线有护框、中间有换防”的思路。不必追求五项全能，关键是让每名球员的长处能被战术用到，同时避免短板被对手反复针对。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>nba2k22在线中文版</h3>
+        <p>面向中文玩家的篮球模拟游戏资讯站，提供玩法解析、阵容建议与操作进阶内容，帮助每一位球友找到属于自己的比赛节奏。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">首页概览</a></li>
+          <li><a href="#modes">核心玩法</a></li>
+          <li><a href="#lineup">球员阵容</a></li>
+          <li><a href="#guide">操作进阶</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#lineup">阵容收藏</a></li>
+          <li><a href="#guide">新手训练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="mailto:hello@example.com">内容反馈邮箱</a></li>
+          <li><a href="#faq">使用帮助</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 nba2k22在线中文版 · 中文篮球模拟游戏内容参考站</span>
+      <span>页面内容为玩法整理与经验分享</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button type="button" id="copyLink" aria-label="复制本页链接" title="复制链接">🔗</button>
+  <button type="button" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'✕':'☰';
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索过滤（玩法卡片 + 阵容条目） */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var modeCards=document.querySelectorAll('#modeGrid .mode-card');
+    var rows=document.querySelectorAll('#lineupList .row');
+    var total=0;
+    modeCards.forEach(function(c){
+      var hit=!q || c.textContent.toLowerCase().indexOf(q)>-1;
+      c.classList.toggle('hide',!hit);
+      if(hit) total++;
+    });
+    rows.forEach(function(r){
+      var hit=!q || r.textContent.toLowerCase().indexOf(q)>-1;
+      r.classList.toggle('hide',!hit);
+    });
+    document.getElementById('emptyTip').style.display=(q && total===0)?'block':'none';
+    if(q){
+      showToast(total>0?('找到 '+total+' 条相关玩法'):'未找到相关内容，换个关键词试试');
+      document.getElementById('modes').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  if(searchBtn){
+    searchBtn.addEventListener('click',doSearch);
+    searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();doSearch();} });
+  }
+
+  /* 玩法标签筛选 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var modeCardsAll=document.querySelectorAll('#modeGrid .mode-card');
+  var emptyTip=document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var key=btn.getAttribute('data-filter');
+      var shown=0;
+      modeCardsAll.forEach(function(c){
+        var ok=(key==='all')||c.getAttribute('data-cat')===key;
+        c.classList.toggle('hide',!ok);
+        if(ok) shown++;
+      });
+      emptyTip.style.display=shown===0?'block':'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，感谢你的认可':'已取消点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?(ans.scrollHeight+40)+'px':'0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var email=document.getElementById('subEmail').value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        showToast('请输入有效的邮箱地址');
+        return;
+      }
+      showToast('订阅成功，玩法简报会发送至你的邮箱');
+      subForm.reset();
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('#mainNav a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+90, current='intro';
+    sections.forEach(function(s){
+      if(s.offsetTop<=pos) current=s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
