@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>56视频网_56视频网在线观看_56视频网免费视频平台</title>
+<meta name="description" content="56视频网是集短视频、影视片段与原创栏目于一体的视频平台，提供高清流畅播放、个性化推荐与创作者投稿服务。">
+<meta name="keywords" content="56视频网,56视频网在线观看,56视频网免费视频平台">
+<meta property="og:title" content="56视频网_56视频网在线观看_56视频网免费视频平台">
+<meta property="og:description" content="56视频网是集短视频、影视片段与原创栏目于一体的视频平台，提供高清流畅播放、个性化推荐与创作者投稿服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12447a;
+  --brand-soft:#e6f0ff;
+  --accent:#f2552c;
+  --ink:#141c2b;
+  --ink-2:#3d4a5c;
+  --ink-3:#6b7a8f;
+  --line:#dbe3ee;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,28,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#38b6ff);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.4rem .75rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#d7e8ff 0%,transparent 60%),
+    radial-gradient(700px 380px at 92% 0%,#ffe9e0 0%,transparent 55%),
+    linear-gradient(180deg,#ffffff 0%,#f5f8fd 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.4px;
+  padding:.3rem .8rem;border-radius:999px;
+}
+h1{
+  font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+h1 span{color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.04rem;margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.badge-float{
+  position:absolute;bottom:-14px;left:-8px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .95rem;font-size:.85rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+.section-head .eyebrow{margin-bottom:.6rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .55rem;letter-spacing:-.3px}
+h3{font-size:1.08rem;margin:.2rem 0 .4rem}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4f5}
+.card-media{position:relative;overflow:hidden;background:#e9eff8}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,68,122,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--ink-3)}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand-soft);border-color:#a9c8f4;color:var(--brand-dark)}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .45rem .35rem .95rem;flex:1 1 240px;max-width:340px}
+.search-box input{border:0;outline:0;font:inherit;font-size:.92rem;flex:1;min-width:0;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-weight:700;font-size:.85rem;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand-dark)}
+.empty-hint{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);text-align:center;background:#fff}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;
+  transition:.22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4f5}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1rem;margin-bottom:.7rem;
+}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:#c3d6f2;line-height:1;display:block;margin-bottom:.5rem;
+}
+.step p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#a9c8f4;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.2rem;font-weight:700;color:var(--brand);flex:0 0 auto;
+  transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),#1f6feb 55%,#38b6ff);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;display:flex;gap:1.6rem;
+  align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:0 18px 40px rgba(18,68,122,.24);
+}
+.cta h2{margin:0 0 .4rem;color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.88);max-width:52ch}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#e6f0ff}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+.site-footer{background:#fff;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{font-size:.95rem;margin-bottom:.7rem;color:var(--ink)}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-grid a{font-size:.9rem;color:var(--ink-2)}
+.footer-grid p{font-size:.9rem;color:var(--ink-2);margin:.4rem 0 0;max-width:36ch}
+.copyright{border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:var(--ink-3)}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.topbtn{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.topbtn.show{opacity:1;pointer-events:auto}
+.topbtn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.4rem 0}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;inset:100% 0 auto 0;background:#fff;border-bottom:1px solid var(--line);
+       padding:.6rem 4%;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:1.8rem 1.3rem}
+  .search-box{max-width:none;width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  h1{font-size:1.65rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"56视频网",
+  "url":"https://www.example56video.com/",
+  "description":"56视频网是集短视频、影视片段与原创栏目于一体的视频平台，提供高清流畅播放、个性化推荐与创作者投稿服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example56video.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"56视频网",
+    "foundingDate":"2016"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="56视频网 首页">
+      <span class="mark" aria-hidden="true">56</span>56视频网
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#channels">频道栏目</a></li>
+        <li><a href="#platform">平台能力</a></li>
+        <li><a href="#creator">创作者中心</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">★ 56视频网 · 高清流畅播放</span>
+        <h1>在<span>56视频网</span>，看见每一段值得被分享的影像</h1>
+        <p class="lead">56视频网以短视频、影视片段、原创栏目为核心，提供稳定高清的在线播放体验与贴近兴趣的推荐流。无论你想找生活灵感、学习干货还是城市记录，都能在这里快速发现、流畅观看、轻松收藏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览热门频道</a>
+          <a class="btn btn-ghost" href="#creator">成为创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>680万+</strong><span>累计入驻创作者</span></div>
+          <div class="stat"><strong>4.2亿</strong><span>月均播放次数</span></div>
+          <div class="stat"><strong>99.2%</strong><span>播放流畅度好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="56视频网播放界面中正在播放的城市夜景短视频画面">
+        </figure>
+        <span class="badge-float">今日新增 1.8 万条优质视频</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">频道精选</span>
+        <h2>56视频网五大内容频道</h2>
+        <p>按兴趣组织的频道结构，让每次打开都更快找到想看的内容。频道持续更新，支持标签筛选与关键词搜索。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="频道筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="life" aria-pressed="false">生活灵感</button>
+          <button class="chip" type="button" data-filter="learn" aria-pressed="false">知识科普</button>
+          <button class="chip" type="button" data-filter="city" aria-pressed="false">城市记录</button>
+          <button class="chip" type="button" data-filter="film" aria-pressed="false">影视解读</button>
+          <button class="chip" type="button" data-filter="music" aria-pressed="false">音乐现场</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="q">搜索频道关键词</label>
+          <input id="q" type="search" placeholder="输入关键词，如 城市、科普…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="life" data-tags="手作 家居 慢生活">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=800&q=70" alt="56视频网生活灵感频道中的手作家居短视频封面">
+            <span class="tag">生活灵感</span>
+          </div>
+          <div class="card-body">
+            <h3>手作与家居的日常练习</h3>
+            <p>从木工入门到旧物改造，三分钟看懂一个可落地的居家小项目，适合周末亲子一起完成。</p>
+            <div class="card-meta"><span>更新于 12 月 22 日</span><span>播放 128.6万</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="8421">👍 喜欢 8421</button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn" data-tags="科普 天文 物理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="知识科普频道中关于天文望远镜原理的视频封面">
+            <span class="tag">知识科普</span>
+          </div>
+          <div class="card-body">
+            <h3>科普课堂：看懂夜空的光</h3>
+            <p>用五组实拍画面讲清星轨成因与望远镜成像原理，配有逐帧图解，零基础也能跟上。</p>
+            <div class="card-meta"><span>更新于 12 月 21 日</span><span>播放 96.3万</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="6107">👍 喜欢 6107</button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-tags="城市 街拍 夜景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市记录频道中拍摄城市夜景灯光的短视频封面">
+            <span class="tag">城市记录</span>
+          </div>
+          <div class="card-body">
+            <h3>城市记录：凌晨四点的街</h3>
+            <p>跟随快递员与早餐店老板的镜头，记录一座城市苏醒前的两小时，画面质朴、节奏舒缓。</p>
+            <div class="card-meta"><span>更新于 12 月 20 日</span><span>播放 74.9万</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="5320">👍 喜欢 5320</button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-tags="影视 解说 剪辑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="影视解读频道中的电影片段剪辑解说视频封面">
+            <span class="tag">影视解读</span>
+          </div>
+          <div class="card-body">
+            <h3>一句话读懂影片调色逻辑</h3>
+            <p>拆解经典段落的光比与色温选择，用对比画面展示暖冷转换如何推动情绪，适合剪辑初学者。</p>
+            <div class="card-meta"><span>更新于 12 月 19 日</span><span>播放 112.4万</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="7455">👍 喜欢 7455</button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-tags="音乐 现场 演奏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=800&q=70" alt="音乐现场频道中小型演出舞台的短视频封面">
+            <span class="tag">音乐现场</span>
+          </div>
+          <div class="card-body">
+            <h3>小场地里的大情绪</h3>
+            <p>走进一间可容纳百人的livehouse，记录乐队排练与正式演出的差别，保留现场原声。</p>
+            <div class="card-meta"><span>更新于 12 月 18 日</span><span>播放 58.2万</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="4208">👍 喜欢 4208</button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-tags="美食 探店 厨房">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="56视频网生活频道中家常菜制作短视频的封面">
+            <span class="tag">生活灵感</span>
+          </div>
+          <div class="card-body">
+            <h3>二十分钟做一桌家常</h3>
+            <p>三道菜的时间线被压进一段短视频，附刀工与火候要点，兼顾效率与口感，适合工作日。</p>
+            <div class="card-meta"><span>更新于 12 月 17 日</span><span>播放 143.7万</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="9033">👍 喜欢 9033</button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的内容，换个关键词或切换频道试试。</p>
+    </div>
+  </section>
+
+  <section id="platform">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台能力</span>
+        <h2>56视频网如何让观看更稳定、更省心</h2>
+        <p>平台从播放、分发到互动做了系统性优化，让内容在不同网络与设备上都能保持一致的观看体验。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>自适应码率播放</h3>
+          <p>根据当前带宽在清晰度之间无缝切换，避免缓冲打断，弱网条件下仍可连贯观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>兴趣推荐引擎</h3>
+          <p>结合观看时长、收藏与搜索行为优化推荐流，降低无效刷屏，让发现更有针对性。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◱</div>
+          <h3>多端同步观看</h3>
+          <p>手机、平板与网页端的观看进度、收藏列表保持同步，换设备继续看不必再找。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✓</div>
+          <h3>内容安全审核</h3>
+          <p>上传即进入机器初筛与人工复核流程，违规内容快速拦截，守护社区讨论氛围。</p>
+        </div>
+      </div>
+
+      <div class="steps" style="margin-top:1.8rem">
+        <div class="step">
+          <h3>打开即看</h3>
+          <p>首页首屏直接呈现推荐内容，无需登录即可浏览，加载过程不插播多余等待页。</p>
+        </div>
+        <div class="step">
+          <h3>精准筛选</h3>
+          <p>通过频道标签与关键词组合筛选，把你关心的片段从海量内容里快速挑出来。</p>
+        </div>
+        <div class="step">
+          <h3>互动沉淀</h3>
+          <p>点赞、收藏与分享都会被记录，形成属于你的观看轨迹，方便随时回看与整理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="creator" class="alt">
+    <div class="wrap">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <span class="eyebrow">创作者中心</span>
+          <h2>在56视频网，让好内容被更多人看见</h2>
+          <p style="color:var(--ink-2)">从选题、拍摄到发布与数据分析，创作者中心把复杂流程收拢成一条清晰的路径。系统会依据完播率、互动质量与内容标签给出改进建议，帮助你把同一份创作打磨得更耐看。</p>
+          <p style="color:var(--ink-2)">平台同时提供素材版权提示与合规模板，减少误用风险；新账号在完成基础认证后即可获得首轮流量扶持，让冷启动不再漫长。</p>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-primary" type="button" id="joinBtn">提交创作者申请</button>
+            <button class="btn btn-ghost" type="button" id="copyBtn">复制本站链接</button>
+          </div>
+        </div>
+        <figure style="margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="56视频网创作者使用手机与稳定器拍摄短视频的场景">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于56视频网的常见疑问</h2>
+        <p>以下内容整理自平台帮助文档与用户反馈，点击任意问题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>56视频网观看需要注册或付费吗？</summary>
+          <p>普通频道的浏览与播放对未登录用户开放，无需注册即可观看。登录后可使用收藏、观看历史同步等个人化功能；平台视频以免费内容为主。</p>
+        </details>
+        <details>
+          <summary>为什么有时清晰度会自动变化？</summary>
+          <p>这是自适应码率机制在起作用。当网络波动时，播放器会在不中断的前提下调整清晰度，网络恢复后自动回到原有画质，减少卡顿与重新加载。</p>
+        </details>
+        <details>
+          <summary>怎样把自己拍的作品上传到56视频网？</summary>
+          <p>在创作者中心完成基础信息与身份认证后即可进入上传页，支持常见视频格式。提交后会经过机器初筛与人工复核，通过后按发布时间进入推荐分发。</p>
+        </details>
+        <details>
+          <summary>收藏的视频会一直保留吗？</summary>
+          <p>只要视频未被创作者删除或下架，收藏记录会长期保留，并在多端之间同步。若内容因合规原因下架，收藏列表中会显示相应提示。</p>
+        </details>
+        <details>
+          <summary>遇到不实信息或侵权内容如何反馈？</summary>
+          <p>可在视频页面使用反馈入口提交说明与佐证材料，平台会在核实后处理。我们鼓励提供完整的时间点与来源，以便更准确判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="开始使用">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>现在就打开56视频网，开启你的影像之旅</h2>
+          <p>搜索你关心的主题，或从频道开始漫游。每一段播放，都是一次新的发现。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">前往频道</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="mark" aria-hidden="true">56</span>56视频网</a>
+        <p>56视频网专注短视频与原创影像内容的记录、分发与观看体验，让值得被看见的片段更容易被找到。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#channels">生活灵感</a></li>
+          <li><a href="#channels">知识科普</a></li>
+          <li><a href="#channels">城市记录</a></li>
+          <li><a href="#channels">影视解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台服务</h3>
+        <ul>
+          <li><a href="#platform">播放体验</a></li>
+          <li><a href="#creator">创作者中心</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合规</h3>
+        <ul>
+          <li><a href="#faq">内容反馈</a></li>
+          <li><a href="#faq">版权提示</a></li>
+          <li><a href="#creator">合作投稿</a></li>
+          <li><a href="#top">站点声明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 56视频网 版权所有</span>
+      <span>更新日期：2026 年 12 月 24 日 · 内容以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="topbtn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainnav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 频道筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var input = document.getElementById('q');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + card.dataset.tags).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    applyFilter();
+    var kw = (input.value || '').trim();
+    if(kw) toast('已按“' + kw + '”筛选内容');
+    else toast('已显示全部内容');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter') runSearch(); });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var n = parseInt(likeBtn.dataset.count, 10) || 0;
+      if(likeBtn.dataset.liked === '1'){
+        n -= 1; likeBtn.dataset.liked = '0'; likeBtn.classList.remove('on');
+        likeBtn.textContent = '👍 喜欢 ' + n;
+        likeBtn.dataset.count = n;
+      } else {
+        n += 1; likeBtn.dataset.liked = '1'; likeBtn.classList.add('on');
+        likeBtn.textContent = '👍 已喜欢 ' + n;
+        likeBtn.dataset.count = n;
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.classList.toggle('on', !on);
+      favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏列表');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('本站链接已复制到剪贴板'); })
+          .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: document.title, url: location.href}).catch(function(){});
+      } else {
+        toast('可复制地址栏链接，分享给好友一起看');
+      }
+    });
+  }
+
+  /* 投稿入口弹窗 */
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      toast('创作者申请通道已开启，请完善资料后提交');
+    });
+  }
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+    var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+    var pos = window.scrollY + 120;
+    var activeId = 'top';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) activeId = s.id; });
+    document.querySelectorAll('.nav a').forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + activeId);
+    });
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
